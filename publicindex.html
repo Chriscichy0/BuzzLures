@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buzz Lures</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <h1>Buzz Lures</h1>
+    <p>Premium fishing lures. Designed to strike.</p>
+    <button id="buyBtn">Buy Now</button>
+  </header>
+
+  <section class="product">
+    <h2>Buzz Lure – Signature Series</h2>
+    <p>
+      Precision-balanced fishing lure crafted for serious anglers.
+      Durable, proven, and built to perform in real conditions.
+    </p>
+    <p class="price">$11.99</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Buzz Lures</p>
+  </footer>
+
+  <script>
+    document.getElementById("buyBtn").addEventListener("click", async () => {
+      const response = await fetch("/create-checkout-session", {
+        method: "POST",
+      });
+      const data = await response.json();
+      window.location.href = data.url;
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f5;
+  color: #1e1e1e;
+}
+
+.hero {
+  background: #0f2a1d;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero button {
+  padding: 14px 28px;
+  font-size: 16px;
+  background: white;
+  color: #0f2a1d;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.product {
+  padding: 60px 20px;
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+}
